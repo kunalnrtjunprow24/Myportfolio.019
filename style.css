@@ -1,0 +1,261 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* กำหนดรูปแบบของหน้าเว็บไซต์ (โทนสีฟ้าเทา) */
+body {
+    font-family: "Fredoka", "Mali", cursive, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    background-color: #dbe6ef; /* สีฟ้าเทาอ่อนสำหรับพื้นหลังนอกสุด */
+    color: #1e293b;
+}
+
+/* กล่องหลัก */
+.browser {
+    max-width: 2000px;
+    margin: 0 auto;
+    background: #f8fafc; /* สีขาวอมฟ้าเทาอ่อน */
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.12);
+}
+
+.navbar {
+    background: #b8cad9; /* สีฟ้าเทาสำหรับแถบเมนู */
+    padding: 25px 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #1e3a5f; /* สีกรมท่าอมเทาเข้ม */
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 600;
+    color: #2c4766;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #0369a1; /* สีฟ้าสดขึ้นเมื่อชี้เมาส์ */
+}
+
+.hero {
+    background: #edf3f8; /* สีฟ้าเทาจางๆ สบายตา */
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 60px;
+    display: flex;
+    min-height: 240px;
+}
+
+.profile-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #7dd3fc; /* ขอบวงกลมสีฟ้าเทาสว่าง */
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* รูปภาพโปรไฟล์ในวงกลม */
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.head {
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    top: 30px;
+    left: 75px;
+}
+
+.body {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    bottom: 0;
+    left: 40px;
+}
+
+.hero-text {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    color: #1e3a5f;
+}
+
+.hero-text p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #475569;
+    margin-top: 6px;
+}
+
+/*-----Project Section-----*/
+.project {
+    padding: 25px 48px 55px;
+    background: #cbd9e6; /* พื้นหลังโซนผลงานโทนฟ้าเทา */
+}
+
+.project h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.project-card {
+    background: #f8fafc;
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid #94a3b8;
+    box-shadow: 0 8px 20px rgba(30, 41, 59, 0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 28px rgba(30, 41, 59, 0.18);
+}
+
+.project-image {
+    height: 110px;
+    background: #e2e8f0;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e3a5f;
+}
+
+/* แยกเฉดฟ้าเทา 3 กล่อง */
+.project-card:nth-child(1) {
+    background: #f0f7ff;
+    border-color: #93c5fd;
+}
+.project-card:nth-child(1) .project-image {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.project-card:nth-child(2) {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+.project-card:nth-child(2) .project-image {
+    background: #cbd5e1;
+    color: #334155;
+}
+
+.project-card:nth-child(3) {
+    background: #ecfeff;
+    border-color: #67e8f9;
+}
+.project-card:nth-child(3) .project-image {
+    background: #cffafe;
+    color: #0e7490;
+}
+
+/*-----Contact Section-----*/
+.contact {
+    background: #b8cad9;
+    padding: 40px 80px 35px;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+}
+
+.contact-text h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    color: #1e3a5f;
+}
+
+.contact-text p {
+    font-size: 20px;
+    color: #334155;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #64748b;
+    border-radius: 24px;
+    font-family: "Unkempt", cursive;
+    font-size: 20px;
+    outline: none;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.contact-form input {
+    height: 55px;
+}
+
+.contact-form textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #0284c7;
+}
+
+.contact-form button {
+    width: 150px;
+    padding: 8px;
+    border: none;
+    border-radius: 30px;
+    background: #334155;
+    color: #ffffff;
+    font-family: "Unkempt", cursive;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #0369a1;
+}
